@@ -9,3 +9,4 @@ The estimate form posts to FormSubmit. Its first submission is held until the on
 The WhatsApp button uses the published business phone number; confirm the number is registered with WhatsApp before launch.
 Social profile links were supplied by the business and are included in the footer and LocalBusiness schema.
 The home hero uses a project photo from the provided FOTOS collection.
+The nine client photos received on 2026-10-19 are in FOTOS/client-2026-10-19/ and appear in the gallery with their service names. They also illustrate the corresponding service pages.

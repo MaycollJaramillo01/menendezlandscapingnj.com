@@ -35,22 +35,35 @@ MEDIA = {
     "painting.jpeg": "f35203b4-d17f-46ab-b142-94e04a0b73da.jpeg",
     "garden.jpeg": "b93a463d-1b38-4ce9-bfa5-bb578931f37f.jpeg",
     "lawn.jpeg": "b867b5fc-32d7-443a-913e-ef732670edbe (1).jpeg",
+    "retaining-walls.jpeg": "client-2026-10-19/retaining-walls.jpeg",
+    "fence.jpeg": "client-2026-10-19/fence.jpeg",
+    "sidewalks.jpeg": "client-2026-10-19/sidewalks.jpeg",
+    "sidewalks-detail.jpeg": "client-2026-10-19/sidewalks-detail.jpeg",
+    "concrete.jpeg": "client-2026-10-19/concrete.jpeg",
+    "mulching-beds.jpeg": "client-2026-10-19/mulching-beds.jpeg",
+    "mulching-stone-steps.jpeg": "client-2026-10-19/mulching-stone-steps.jpeg",
+    "pruning-topiary.jpeg": "client-2026-10-19/pruning-topiary.jpeg",
+    "lawn-maintenance.jpeg": "client-2026-10-19/lawn-maintenance.jpeg",
     "brand-mark.png": None,
 }
 
 GROUPS = [
-    {"id": "landscaping", "name": "Landscaping", "image": "landscaping.jpeg", "alt": "Lawn, garden beds and stone landscape edging", "intro": "Design, installation and care for garden and outdoor spaces."},
-    {"id": "hardscaping", "name": "Hardscaping", "image": "hero-patio.jpeg", "alt": "Paver patio and outdoor living area", "intro": "Patios, walkways, stonework and power washing."},
+    {"id": "landscaping", "name": "Landscaping", "image": "lawn-maintenance.jpeg", "alt": "Freshly mowed lawn with curved stripes at a residential property", "intro": "Landscape design, lawn maintenance, mulching, pruning and planting."},
+    {"id": "hardscaping", "name": "Hardscaping", "image": "retaining-walls.jpeg", "alt": "Terraced block retaining walls beside a landscaped slope", "intro": "Retaining walls, fences, sidewalks, concrete, patios and stonework."},
     {"id": "remodeling", "name": "Home remodeling", "image": "kitchen.jpeg", "alt": "Kitchen remodeling work in progress", "intro": "Kitchen, bathroom, flooring and painting projects."},
 ]
 
 SERVICES = [
     {"id":"landscaping","group":"Landscaping","name":"Landscaping","seo":"Landscaping Design & Installation","headline":"A landscape that fits your property.","summary":"Design, installation and maintenance for gardens and outdoor spaces.","body":"Plan and install outdoor spaces around your property, from garden areas to broader landscape updates. Menendez Landscaping also provides maintenance for residential and commercial customers.","points":["Landscape planning and layout","Garden and outdoor-area installation","Maintenance suited to the property"],"image":"landscaping.jpeg","alt":"Residential landscape with lawn, planting beds and stone edging"},
-    {"id":"mulching","group":"Landscaping","name":"Mulching","seo":"Mulching Service","headline":"A clean finish for garden beds.","summary":"Mulch application to help protect soil, retain moisture and refresh beds.","body":"Fresh mulch can give planting beds a tidy finish while helping the soil retain moisture. Application and coverage are planned around the condition and layout of each bed.","points":["Refresh existing planting beds","Help protect soil and conserve moisture","Finish bed edges for a neat appearance"],"image":"mulching.jpeg","alt":"Garden bed with ornamental plants and fresh mulch"},
-    {"id":"pruning","group":"Landscaping","name":"Pruning","seo":"Tree & Shrub Pruning","headline":"Keep plants shaped and cared for.","summary":"Pruning and maintenance for trees, shrubs and other vegetation.","body":"Pruning helps keep trees, shrubs and other plants neat and aligned with the surrounding landscape. Each project is scoped around the vegetation on site and the work requested.","points":["Tree and shrub pruning","Vegetation maintenance","A finish that works with surrounding beds"],"image":"pruning.jpeg","alt":"Established shrubs and colorful landscape planting"},
+    {"id":"mulching","group":"Landscaping","name":"Mulching","seo":"Mulching Service","headline":"A clean finish for garden beds.","summary":"Mulch application to help protect soil, retain moisture and refresh beds.","body":"Fresh mulch can give planting beds a tidy finish while helping the soil retain moisture. Application and coverage are planned around the condition and layout of each bed.","points":["Refresh existing planting beds","Help protect soil and conserve moisture","Finish bed edges for a neat appearance"],"image":"mulching-beds.jpeg","alt":"Fresh red mulch and a curved river-stone planting bed beside a brick home"},
+    {"id":"pruning","group":"Landscaping","name":"Pruning","seo":"Tree & Shrub Pruning","headline":"Keep plants shaped and cared for.","summary":"Pruning and maintenance for trees, shrubs and other vegetation.","body":"Pruning helps keep trees, shrubs and other plants neat and aligned with the surrounding landscape. Each project is scoped around the vegetation on site and the work requested.","points":["Tree and shrub pruning","Vegetation maintenance","A finish that works with surrounding beds"],"image":"pruning-topiary.jpeg","alt":"Carefully pruned spiral and rounded shrubs in a mulched garden bed"},
     {"id":"planting","group":"Landscaping","name":"Planting","seo":"Garden Planting & Seasonal Care","headline":"Give your garden a fresh start.","summary":"Planting and garden care, including seasonal and recurring cleanups.","body":"New plantings bring color and structure to a yard. Menendez Landscaping provides planting and garden care, with seasonal and recurring cleanups included in the published service description.","points":["Planting for garden and landscape areas","Care for existing garden spaces","Seasonal and recurring cleanups"],"image":"planting.jpeg","alt":"Flowering garden beds at a residential property"},
     {"id":"landscaping-renovation","group":"Landscaping","name":"Landscaping Renovation","seo":"Landscape Renovation & Redesign","headline":"Make an existing yard work better.","summary":"Refresh, modernize or redesign an existing landscape.","body":"A landscape renovation can give an existing outdoor space a clearer layout and a more considered finish. Start with what is already there and what you want to change.","points":["Review existing landscape conditions","Refresh or redesign outdoor areas","Coordinate updates with hardscaping"],"image":"renovation.jpeg","alt":"New stone walkway connected to a residential landscape"},
-    {"id":"walkways","group":"Hardscaping","name":"Walkways","seo":"Custom Walkway Installation","headline":"A clear path through your property.","summary":"Custom outdoor walkways designed and installed for your property.","body":"A well-planned walkway connects the home, garden and outdoor living areas. Menendez Landscaping designs and installs custom paths to suit the layout and character of your property.","points":["Custom path layout","Paver and stone walkway options","A clean transition into nearby landscape areas"],"image":"walkways.jpeg","alt":"Stone paver walkway under construction in a residential yard"},
+    {"id":"lawn-maintenance","group":"Landscaping","name":"Lawn Maintenance","seo":"Lawn Maintenance & Mowing","headline":"A well-kept lawn, season after season.","summary":"Lawn mowing and routine care for residential and commercial grounds.","body":"Keep your lawn looking neat with mowing and maintenance planned around your property. Menendez Landscaping helps care for grass areas and maintain a tidy finish throughout the growing season.","points":["Lawn mowing","Care for residential and commercial grounds","Maintenance scheduled around your property"],"image":"lawn-maintenance.jpeg","alt":"Freshly mowed lawn with curved stripes behind a residential home"},
+    {"id":"walkways","group":"Hardscaping","name":"Sidewalks & Walkways","seo":"Sidewalk & Walkway Installation","headline":"A clear path through your property.","summary":"Custom sidewalks and outdoor walkways designed and installed for your property.","body":"A well-planned sidewalk or walkway connects the home, garden and outdoor living areas. Menendez Landscaping designs and installs custom paths to suit the layout and character of your property.","points":["Custom sidewalk and path layout","Paver and stone walkway options","A clean transition into nearby landscape areas"],"image":"sidewalks.jpeg","alt":"Curved gray paver sidewalk with dark edging leading to a front entrance"},
+    {"id":"retaining-walls","group":"Hardscaping","name":"Retaining Walls","seo":"Retaining Wall Installation","headline":"Structure for a changing landscape.","summary":"Retaining walls that define garden beds and support changes in ground level.","body":"A retaining wall can make a sloped landscape more useful and give planting areas a defined edge. Menendez Landscaping plans wall projects around the terrain, layout and goals for your outdoor space.","points":["Review the slope and proposed wall layout","Block and stone wall options","Coordinate walls with surrounding planting and paths"],"image":"retaining-walls.jpeg","alt":"Terraced block retaining walls under construction along a landscaped residential slope"},
+    {"id":"fence","group":"Hardscaping","name":"Fence Installation","seo":"Fence Installation","headline":"A defined space for your yard.","summary":"Fence and gate installation planned around your outdoor space.","body":"A fence helps define the boundaries of a yard and organize outdoor areas. Menendez Landscaping installs fences and gates with the layout, access points and needs of your property in mind.","points":["Fence layout for your property","Gate placement and yard access","Discuss materials and the desired finish"],"image":"fence.jpeg","alt":"Wood-framed wire fence with a double gate enclosing a backyard"},
+    {"id":"concrete","group":"Hardscaping","name":"Concrete","seo":"Concrete Driveways & Outdoor Surfaces","headline":"A solid finish for everyday use.","summary":"Concrete work for driveways and other outdoor surfaces.","body":"A finished concrete surface can create a practical entrance or refresh an outdoor area. Menendez Landscaping plans concrete projects around the space, intended use and finish you have in mind.","points":["Driveways and outdoor concrete areas","Review the work area and surface layout","Discuss preparation and finish details"],"image":"concrete.jpeg","alt":"Newly poured concrete driveway with a smooth finish in front of a home"},
     {"id":"patios","group":"Hardscaping","name":"Patios","seo":"Paver Patio Construction","headline":"A patio made for living outside.","summary":"Patio construction for outdoor dining, relaxing and gathering.","body":"A patio can turn an underused yard into a comfortable place to spend time. Menendez Landscaping builds patios planned around the home, available space and the way you want to use it.","points":["Patio layout around the home and yard","Paver and stone options","A finished outdoor area for everyday use"],"image":"patios.jpeg","alt":"Paved outdoor area with surrounding landscape planting"},
     {"id":"stones-hardscaping","group":"Hardscaping","name":"Stones & Hardscaping","seo":"Stonework & Hardscaping","headline":"Stonework with a purpose.","summary":"Stone features and outdoor structures, including retaining walls.","body":"Stonework can add structure, create useful level changes and define outdoor areas. Menendez Landscaping offers stone and hardscaping work, including retaining walls.","points":["Stone features for outdoor spaces","Retaining walls","Hardscape connections to patios and walkways"],"image":"stonework.jpeg","alt":"Stone steps and landscape wall within a residential yard"},
     {"id":"power-washing","group":"Hardscaping","name":"Power Washing","seo":"Exterior Power Washing","headline":"A cleaner look for outdoor surfaces.","summary":"Pressure washing for driveways, patios, walls and other exterior surfaces.","body":"Outdoor surfaces collect dirt and weathering over time. Power washing can refresh areas such as driveways, patios and exterior walls.","points":["Driveways and paved areas","Patios and outdoor surfaces","Exterior walls and other suitable surfaces"],"image":"power-washing.jpeg","alt":"Paved driveway and stone outdoor surface"},
@@ -61,6 +74,15 @@ SERVICES = [
 ]
 
 GALLERY = [
+    ("retaining-walls.jpeg","hardscaping","Retaining Walls","Terraced block retaining walls along a landscaped residential slope"),
+    ("fence.jpeg","hardscaping","Fence Installation","Wood-framed wire fence and double gate in a backyard"),
+    ("sidewalks.jpeg","hardscaping","Sidewalks & Walkways","Curved gray paver sidewalk leading to a front entrance"),
+    ("concrete.jpeg","hardscaping","Concrete","Newly poured concrete driveway in front of a home"),
+    ("mulching-beds.jpeg","landscaping","Mulching","Red mulch and a curved river-stone planting bed beside a brick home"),
+    ("pruning-topiary.jpeg","landscaping","Pruning","Spiral and rounded shrubs shaped in a mulched garden bed"),
+    ("lawn-maintenance.jpeg","landscaping","Lawn Maintenance","Freshly mowed lawn with curved stripes at a residential property"),
+    ("sidewalks-detail.jpeg","hardscaping","Sidewalks & Walkways","Light paver walkway with dark borders and landscaped beds"),
+    ("mulching-stone-steps.jpeg","landscaping","Mulching","Fresh dark mulch around shrubs, boulders and stone steps"),
     ("hero-patio.jpeg","hardscaping","Paver patio & outdoor living","Paver patio and pergola beside a residential home"),
     ("walkways.jpeg","hardscaping","Walkway installation","New paver walkway under construction"),
     ("stonework.jpeg","hardscaping","Stone steps & landscape","Stone steps and retaining wall in a landscaped yard"),
@@ -100,7 +122,7 @@ def header(active=""):
     service_dropdown = f'''<div class="nav-dropdown" data-service-dropdown>
         <button class="nav-dropdown__trigger{service_active}" type="button" aria-expanded="false" aria-controls="service-nav-panel">Services<span class="nav-dropdown__chevron" aria-hidden="true"></span></button>
         <div class="nav-dropdown__panel" id="service-nav-panel" hidden>
-          <a class="nav-dropdown__all" href="/services/">All services <span>Browse all 13 services</span></a>
+          <a class="nav-dropdown__all" href="/services/">All services <span>Browse all {len(SERVICES)} services</span></a>
           {service_links}
         </div>
       </div>'''
@@ -170,9 +192,9 @@ def home_page():
         </article>''')
 
     home_gallery = [
-        ("hero-patio.jpeg","Patio & hardscaping","Paver patio and outdoor living area"),
-        ("landscaping.jpeg","Landscape renovation","Garden beds and stone landscape edging"),
-        ("mulching.jpeg","Mulching & planting","Fresh mulch and established planting beds"),
+        ("retaining-walls.jpeg","Retaining Walls","Terraced block retaining walls beside a landscaped slope"),
+        ("lawn-maintenance.jpeg","Lawn Maintenance","Freshly mowed lawn with curved stripes behind a home"),
+        ("mulching-beds.jpeg","Mulching","Red mulch and a curved river-stone planting bed"),
         ("kitchen.jpeg","Kitchen remodeling","Residential kitchen remodeling project"),
     ]
     gallery_cards = "".join(
@@ -189,7 +211,7 @@ def home_page():
         for i,(icon_name,title,copy) in enumerate(process_steps)
     )
     faqs = [
-        ("What services does Menendez Landscaping offer?","The company offers landscaping and garden care, patios, walkways, stonework, power washing, and home remodeling."),
+        ("What services does Menendez Landscaping offer?","The company offers landscaping, lawn maintenance, mulching, pruning, planting, retaining walls, fences, sidewalks and walkways, concrete, patios, stonework, power washing, and home remodeling."),
         ("Where does Menendez Landscaping work?","The company is based in Hamilton, New Jersey, and advertises an approximate 50–70 mile service radius. Share your town or ZIP to confirm coverage."),
         ("How do I request a free estimate?","Call (609) 516-6584, email info@menendezlandscapingnj.com, or send your project details through the contact form."),
     ]
@@ -227,7 +249,7 @@ def home_page():
     <section class="home-services section" aria-labelledby="home-services-title">
       <div class="shell"><div class="section-heading section-heading--center"><p class="eyebrow">Services</p><h2 id="home-services-title">One team for outside and in.</h2><p>Landscaping, patios and stonework, plus home remodeling.</p></div>
         <div class="home-service-grid">{''.join(home_groups)}</div>
-        <div class="section-tail"><a class="text-link" href="/services/">See all 13 services {icon("arrow-right")}</a></div>
+        <div class="section-tail"><a class="text-link" href="/services/">See all {len(SERVICES)} services {icon("arrow-right")}</a></div>
       </div>
     </section>
     <section class="section work-preview shell" aria-labelledby="work-title">
@@ -271,8 +293,8 @@ def services_page():
         items = [x for x in SERVICES if x["group"] == group["name"]]
         rows = "".join(f'<a class="service-row" href="/services/{item["id"]}/"><span><strong>{item["name"]}</strong><small>{item["summary"]}</small></span><span aria-hidden="true">↗</span></a>' for item in items)
         blocks.append(f'''<section class="service-group" id="{group["id"]}"><div class="service-group__image-wrap">{image(group["image"],group["alt"],"service-group__image")}<span class="service-group__image-label">{group["name"]}</span></div><div class="service-group__content"><p class="eyebrow">{group["name"]}</p><h2>{headlines[group["name"]]}</h2><p>{group["intro"]}</p><div class="service-list">{rows}</div></div></section>''')
-    content = f'''<section class="page-intro shell"><div><p class="eyebrow">Our services · Hamilton, NJ</p><h1>Outdoor projects and home updates, handled by one team.</h1></div><p>Explore 13 services across landscaping, hardscaping and home remodeling. Each service has its own page with details and a direct estimate link.</p></section><div class="service-groups shell">{"".join(blocks)}</div><section class="cta-strip shell"><div><p class="eyebrow eyebrow--light">Start with your project</p><h2>Not sure which service fits?</h2><p>Describe the work and the team can help discuss the next step.</p></div><div class="cta-strip__actions">{cta_button()}<a class="button button--outline-light" href="tel:{PHONE_HREF}">Call {PHONE}</a></div></section>'''
-    return layout("Landscaping & Remodeling Services | Menendez Landscaping","Browse all 13 Menendez Landscaping services in Hamilton, NJ: landscaping, mulching, pruning, patios, walkways, stonework and home remodeling.",content,"services","services",body_class="page-services")
+    content = f'''<section class="page-intro shell"><div><p class="eyebrow">Our services · Hamilton, NJ</p><h1>Outdoor projects and home updates, handled by one team.</h1></div><p>Explore {len(SERVICES)} services across landscaping, hardscaping and home remodeling. Each service has its own page with details and a direct estimate link.</p></section><div class="service-groups shell">{"".join(blocks)}</div><section class="cta-strip shell"><div><p class="eyebrow eyebrow--light">Start with your project</p><h2>Not sure which service fits?</h2><p>Describe the work and the team can help discuss the next step.</p></div><div class="cta-strip__actions">{cta_button()}<a class="button button--outline-light" href="tel:{PHONE_HREF}">Call {PHONE}</a></div></section>'''
+    return layout("Landscaping & Remodeling Services | Menendez Landscaping",f"Browse all {len(SERVICES)} Menendez Landscaping services in Hamilton, NJ, including lawn maintenance, retaining walls, fences, sidewalks, concrete and home remodeling.",content,"services","services",body_class="page-services")
 
 def service_page(item):
     related = [x for x in SERVICES if x["group"] == item["group"] and x["id"] != item["id"]][:3]
@@ -301,7 +323,8 @@ def about_page():
 def gallery_page():
     filters = [("all","All work"),("landscaping","Landscaping"),("hardscaping","Hardscaping"),("remodeling","Remodeling")]
     buttons = "".join(f'<button type="button" class="filter-button{" is-active" if i==0 else ""}" data-filter="{v}" aria-pressed="{str(i==0).lower()}">{label}</button>' for i,(v,label) in enumerate(filters))
-    cards = "".join(f'<a class="gallery-card{" gallery-card--tall" if i%5==0 else ""}" href="/contact/" data-category="{category}"><span class="gallery-card__image">{image(photo,alt)}</span><span class="gallery-card__caption"><span>{label}</span><small>{category.title()}</small></span></a>' for i,(photo,category,label,alt) in enumerate(GALLERY))
+    tall_photos = {"fence.jpeg", "sidewalks.jpeg", "concrete.jpeg", "mulching-beds.jpeg", "lawn-maintenance.jpeg"}
+    cards = "".join(f'<a class="gallery-card{" gallery-card--tall" if photo in tall_photos or i%5==0 else ""}" href="/contact/" data-category="{category}"><span class="gallery-card__image">{image(photo,alt)}</span><span class="gallery-card__caption"><span>{label}</span><small>{category.title()}</small></span></a>' for i,(photo,category,label,alt) in enumerate(GALLERY))
     content = f'''<section class="page-intro shell"><div><p class="eyebrow">Project gallery</p><h1>Work across yards, paths and interiors.</h1></div><p>Browse selected project photos from Menendez Landscaping. Ask the team about work that fits your property.</p></section><section class="gallery-section shell" aria-label="Project photos"><div class="gallery-filters" role="group" aria-label="Filter project photos">{buttons}</div><div class="gallery-grid">{cards}</div></section><section class="cta-strip shell"><div><p class="eyebrow eyebrow--light">A project of your own</p><h2>Want to see what’s possible at your property?</h2><p>Send a few details and request a free estimate.</p></div><div class="cta-strip__actions">{cta_button()}<a class="button button--outline-light" href="tel:{PHONE_HREF}">Call {PHONE}</a></div></section>'''
     return layout("Project Gallery | Menendez Landscaping","View landscaping, hardscaping and home remodeling photos from Menendez Landscaping in Hamilton, New Jersey.",content,"gallery","gallery",body_class="page-gallery")
 
@@ -363,5 +386,6 @@ The estimate form posts to FormSubmit. Its first submission is held until the on
 The WhatsApp button uses the published business phone number; confirm the number is registered with WhatsApp before launch.
 Social profile links were supplied by the business and are included in the footer and LocalBusiness schema.
 The home hero uses a project photo from the provided FOTOS collection.
+The nine client photos received on 2026-10-19 are in FOTOS/client-2026-10-19/ and appear in the gallery with their service names. They also illustrate the corresponding service pages.
 """, encoding="utf-8")
 print(f"Generated {len(routes)} pages and {len(MEDIA)} image assets in public/.")
