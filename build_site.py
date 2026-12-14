@@ -386,6 +386,8 @@ Set these environment variables in the Vercel project (Settings > Environment Va
 - SMTP_HOST, SMTP_PORT (465 by default; 587 uses STARTTLS), SMTP_USER, SMTP_PASS
 - optional: SMTP_SECURE (true/false, overrides the port default), SMTP_FROM (defaults to SMTP_USER), CONTACT_TO (defaults to info@menendezlandscapingnj.com)
 The email's Reply-To is the customer's address, so replying answers the customer directly.
+SMTP account (GoDaddy cPanel): SMTP_HOST=mail.menendezlandscaping.net, SMTP_PORT=465, SMTP_USER=notifications@menendezlandscaping.net.
+Keep SMTP_PASS only in Vercel, never in this repository.
 The WhatsApp button uses the published business phone number; confirm the number is registered with WhatsApp before launch.
 Social profile links were supplied by the business and are included in the footer and LocalBusiness schema.
 The home hero uses a project photo from the provided FOTOS collection.
