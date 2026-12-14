@@ -83,6 +83,16 @@ if (serviceSelect) {
 
 const form = document.querySelector("[data-contact-form]");
 if (form) {
+  const sent = new URLSearchParams(window.location.search).get("sent");
+  const initialStatus = document.querySelector("#form-status");
+  if (initialStatus && sent === "1") {
+    initialStatus.dataset.state = "success";
+    initialStatus.textContent = "Your request has been received. Menendez Landscaping will follow up shortly.";
+  } else if (initialStatus && sent === "0") {
+    initialStatus.dataset.state = "error";
+    initialStatus.textContent = "We couldn't send the request online. Please call (609) 516-6584 or use the email link below.";
+  }
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const status = document.querySelector("#form-status");
@@ -90,7 +100,6 @@ if (form) {
     const label = button?.querySelector(".submit-label");
     const idleLabel = label?.textContent || "Send estimate request";
     const payload = Object.fromEntries(new FormData(form).entries());
-    payload._replyto = payload.email;
 
     if (button) button.disabled = true;
     if (label) label.textContent = "Sending request…";
@@ -109,17 +118,8 @@ if (form) {
         },
         body: JSON.stringify(payload),
       });
-      const result = await response.json();
-      const activationPending = String(result.message || "").toLowerCase().includes("activation");
-      if (activationPending) {
-        form.reset();
-        if (status) {
-          status.dataset.state = "pending";
-          status.textContent = "Your request is saved. Email delivery needs a one-time confirmation. For a quicker response, call (609) 516-6584.";
-        }
-        return;
-      }
-      if (!response.ok || result.success === false || result.success === "false") {
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.success !== true) {
         throw new Error(result.message || "The form service could not accept the request.");
       }
 

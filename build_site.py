@@ -331,8 +331,7 @@ def gallery_page():
 def contact_page():
     options = "".join(f'<option value="{item["id"]}">{item["name"]}</option>' for item in SERVICES)
     content = f'''<section class="page-intro shell"><div><p class="eyebrow">Contact · Hamilton, NJ</p><h1>Tell us about your project.</h1></div><p>Share the service, your town and what you would like to improve. Free estimates are available for landscaping and remodeling projects.</p></section>
-    <section class="contact-layout shell"><div class="contact-photo">{image("walkways.jpeg","Paver walkway in a residential landscape","contact-photo__image")}<div class="contact-photo__note"><span>Menendez Landscaping</span><strong>Outdoor spaces, built with care.</strong></div></div><div class="contact-form-wrap"><h2>Request a free estimate</h2><p>Add the details you know. You can discuss the project scope with the team.</p><form class="contact-form" action="https://formsubmit.co/{EMAIL}" method="POST" data-ajax-endpoint="https://formsubmit.co/ajax/{EMAIL}" data-contact-form>
-      <input type="hidden" name="_subject" value="New estimate request from Menendez Landscaping website"><input type="hidden" name="_url" value="{SITE}/contact/">
+    <section class="contact-layout shell"><div class="contact-photo">{image("walkways.jpeg","Paver walkway in a residential landscape","contact-photo__image")}<div class="contact-photo__note"><span>Menendez Landscaping</span><strong>Outdoor spaces, built with care.</strong></div></div><div class="contact-form-wrap"><h2>Request a free estimate</h2><p>Add the details you know. You can discuss the project scope with the team.</p><form class="contact-form" action="/api/contact" method="POST" data-ajax-endpoint="/api/contact" data-contact-form>
       <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <div class="field-row"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Last name<input name="last_name" autocomplete="family-name" required></label></div>
       <div class="field-row"><label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label><label>Email address<input type="email" name="email" autocomplete="email" required></label></div>
@@ -382,7 +381,13 @@ Build static pages and the locally bundled Anime.js animations: `npm run build`
 Preview the generated files: `python -m http.server 4173 --directory public`
 Then open http://localhost:4173
 
-The estimate form posts to FormSubmit. Its first submission is held until the one-time activation link sent to info@menendezlandscapingnj.com is opened.
+The estimate form posts to the Vercel function api/contact.js, which sends the request by SMTP (nodemailer).
+Set these environment variables in the Vercel project (Settings > Environment Variables), then redeploy:
+- SMTP_HOST, SMTP_PORT (465 by default; 587 uses STARTTLS), SMTP_USER, SMTP_PASS
+- optional: SMTP_SECURE (true/false, overrides the port default), SMTP_FROM (defaults to SMTP_USER), CONTACT_TO (defaults to info@menendezlandscapingnj.com)
+The email's Reply-To is the customer's address, so replying answers the customer directly.
+SMTP account (GoDaddy cPanel): SMTP_HOST=mail.menendezlandscaping.net, SMTP_PORT=465, SMTP_USER=notifications@menendezlandscaping.net.
+Keep SMTP_PASS only in Vercel, never in this repository.
 The WhatsApp button uses the published business phone number; confirm the number is registered with WhatsApp before launch.
 Social profile links were supplied by the business and are included in the footer and LocalBusiness schema.
 The home hero uses a project photo from the provided FOTOS collection.
